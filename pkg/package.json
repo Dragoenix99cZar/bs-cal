@@ -1,0 +1,15 @@
+{
+  "name": "bs-cal",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "bs_cal_wasm_bg.wasm",
+    "bs_cal_wasm.js",
+    "bs_cal_wasm.d.ts"
+  ],
+  "main": "bs_cal_wasm.js",
+  "types": "bs_cal_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

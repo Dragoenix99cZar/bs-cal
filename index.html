@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Embed B.S. Calendar</title>
+  <style>
+    /* 1. Compact sidebar widget (auto-scales down) */
+    .mini-cal {
+      width: 280px;
+    }
+
+    /* 2. Large dashboard widget (auto-scales up) */
+    .large-cal {
+      width: 460px;
+    }
+
+    /* 3. Fluid container-filling calendar */
+    .fluid-wrapper {
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto; /* Center horizontally */
+    }
+    .fluid-wrapper bs-calendar {
+      width: 100%;
+    }
+
+    /* 4. Floating bottom-right corner widget */
+    .floating-cal {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 280px;
+      z-index: 1000;
+    }
+
+    /* 5. Optional dark theme override via CSS variables */
+    .dark-cal {
+      width: 320px;
+      --bs-bg: #1e293b;
+      --bs-border: #334155;
+      --bs-text: #f8fafc;
+      --bs-muted: #94a3b8;
+      --bs-btn-bg: #0f172a;
+      --bs-btn-hover: #334155;
+      --bs-cell-bg: #1e293b;
+      --bs-cell-border: #334155;
+      --bs-cell-hover: #0f172a;
+      --bs-today-bg: #3b82f6;
+      --bs-today-text: #ffffff;
+      --bs-accent: #60a5fa;
+      --bs-selected-bg: #1e3a8a;
+      --bs-selected-text: #ffffff;
+      --bs-selected-sub: #bfdbfe;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Place anywhere with any size -->
+  <bs-calendar class="mini-cal"></bs-calendar>
+  <bs-calendar class="dark-cal"></bs-calendar>
+
+  <script type="module" src="./pkg/bs-calendar.js"></script>
+</body>
+</html>
